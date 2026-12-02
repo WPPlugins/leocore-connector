@@ -4,7 +4,7 @@ Tags: woocommerce, stock, inventory, sync, excel
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.19
+Stable tag: 1.0.20
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -89,6 +89,9 @@ The pairing code and the device's key are exchanged when you pair. Over plain ht
 2. Recent runs, the store's status checks and the settings.
 
 == Changelog ==
+
+= 1.0.20 =
+* The LeoCore Sync logo on the plugin's page (WooCommerce → LeoCore Connector).
 
 = 1.0.19 =
 * Works with Yoast SEO and Rank Math: the app can fill in empty meta descriptions and focus keyphrases (written only while still empty; undoable). The SEO check reports which SEO plugin is active and which products have none.

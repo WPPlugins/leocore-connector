@@ -139,7 +139,7 @@ class Admin {
 		$fmt = get_option( 'date_format' ) . ' ' . get_option( 'time_format' );
 		?>
 		<div class="wrap">
-			<h1><?php esc_html_e( 'LeoCore Connector', 'leocore-connector' ); ?></h1>
+			<h1 style="display:flex;align-items:center;gap:10px"><img src="<?php echo esc_url( plugins_url( 'assets/logo.png', LEOCORE_CONNECTOR_FILE ) ); ?>" width="32" height="32" alt="" style="flex:none"> <?php esc_html_e( 'LeoCore Connector', 'leocore-connector' ); ?></h1>
 			<p><?php esc_html_e( 'Connects this store to LeoCore Sync. Only paired devices can send changes, every change is recorded, and any run can be undone from the app.', 'leocore-connector' ); ?></p>
 			<?php self::get_app( ! empty( $clients ) ); ?>
 

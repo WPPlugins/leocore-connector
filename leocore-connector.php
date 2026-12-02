@@ -3,7 +3,7 @@
  * Plugin Name:       LeoCore Connector for WooCommerce
  * Plugin URI:        https://leocore.app/sync/
  * Description:       Secure connector between your WooCommerce store and LeoCore Sync (and LeoCore ERP). Applies only signed, approved stock and price changes, keeps a full history, and can undo any run.
- * Version:           1.0.19
+ * Version:           1.0.20
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            Souq E Kamil Trading and Solutions WLL
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'LEOCORE_CONNECTOR_VERSION', '1.0.19' );
+define( 'LEOCORE_CONNECTOR_VERSION', '1.0.20' );
 // Where to get the LeoCore Sync app. leocore.app/sync/ until the Microsoft Store listing exists.
 define( 'LEOCORE_CONNECTOR_APP_URL', 'https://leocore.app/sync/' );
 define( 'LEOCORE_CONNECTOR_SUPPORT_URL', 'https://leocore.app/sync/support/' );
